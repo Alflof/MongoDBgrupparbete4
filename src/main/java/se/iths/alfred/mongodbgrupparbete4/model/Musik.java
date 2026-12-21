@@ -9,8 +9,9 @@ public class Musik {
     @Id
     private String id;
     private String genre;
-    private String artist;
     private String title;
+    private String artist;
+
 
     public Musik() {
 
