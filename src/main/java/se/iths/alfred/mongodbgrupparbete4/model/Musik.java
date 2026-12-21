@@ -4,7 +4,7 @@ import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
 @Document
-public class Music {
+public class Musik {
 
     @Id
     private String id;
@@ -12,11 +12,11 @@ public class Music {
     private String artist;
     private String title;
 
-    public Music() {
+    public Musik() {
 
     }
 
-    public Music(String genre, String artist, String title) {
+    public Musik(String genre, String artist, String title) {
         this.genre = genre;
         this.artist = artist;
         this.title = title;
@@ -39,7 +39,7 @@ public class Music {
 
     @Override
     public String toString() {
-        return "Music{" +
+        return "Musik{" +
                 "id='" + id + '\'' +
                 ", genre='" + genre + '\'' +
                 ", artist='" + artist + '\'' +
