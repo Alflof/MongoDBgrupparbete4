@@ -16,6 +16,9 @@ public class Game {
         this.title = title;
     }
 
+    public Game() {
+    }
+
     public String getId() {
         return id;
     }
