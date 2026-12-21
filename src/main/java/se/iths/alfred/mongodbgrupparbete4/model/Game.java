@@ -10,6 +10,7 @@ public class Game {
     private String id;
     @Field(name = "title")
     private String title;
+    private String platform;
 
     public Game(String title) {
         this.title = title;
@@ -23,8 +24,12 @@ public class Game {
         return title;
     }
 
+    public String getPlatform() {
+        return platform;
+    }
+
     @Override
     public String toString() {
-        return "Game | ID: " + id + " | Title: " + title;
+        return "Game | ID: " + id + " | Title: " + title + " | Platform: " + platform;
     }
 }
