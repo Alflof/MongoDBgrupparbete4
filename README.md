@@ -1,4 +1,7 @@
-# Databas uppgifter: 
+# Grupp 4 - Pierre, Antonia, och Alfred
+
+## Databasuppgifter:
+
 - Java-version: 25
 - Spring Boot-version: 4.2.1
 - Ordinarie databas: mediashop_app
@@ -19,25 +22,34 @@ bsonType: 'string'
  }
  }
 ```
-## Alfred
 
-Snygga till med tabeller senare  
-Collectionnamn: tv-spel  
-Fältnamn: id, title, plattform  
-Datatyper: String, String, String  
-Obligatoriskt fält: title (String)
+## Collections, fältnamn, och datatyper
 
-## Pierre
+### Alfred
 
-Collectionnamn: musik  
-Fältnamn: id, title, genre  
-Datatyper: String, String, String  
-Obligatoriskt fält: title (String)
+| Collection: tv-spel | Java-klass: Game  |
+|---------------------|-------------------|
+| id                  | String (not null) |
+| title               | String            |
+| platform            | String            |
 
-## Antonia
+### Pierre
 
-Collectionnamn: filmer  
-Java-klass : Movie
-Fältnamn: id, title, genre  
-Datatyper: String, String, String  
-Obligatoriskt fält: title (String)  
+| Collection: musik | Java-klass: Musik |
+|-------------------|-------------------|
+| id                | String (not null) |
+| title             | String            |
+| genre             | String            |
+
+### Antonia
+
+| Collection: filmer | Java-klass: Movie |
+|--------------------|-------------------|
+| id                 | String (not null) |
+| title              | String            |
+| genre              | String            |
+
+## Miljövariabler
+
+Applikation: MONGODB_URI  
+Tester: MONGODB_URI_TEST
