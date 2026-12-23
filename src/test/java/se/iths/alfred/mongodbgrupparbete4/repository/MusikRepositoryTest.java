@@ -26,12 +26,13 @@ import static org.junit.jupiter.api.Assertions.*;
 
         @BeforeEach
         void Setup() {
-           IO.println("Ansluten databas: " +
-                   mongoTemplate.getDb().getName());
+            musikRepository.deleteAll();
+            IO.println("Ansluten databas: " +
+                    mongoTemplate.getDb().getName());
 
 
-        //message delete all
         }
+
         @Test
         void SaveAndVerifyMessageSaved() {
 
