@@ -3,7 +3,7 @@ package se.iths.alfred.mongodbgrupparbete4.model;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
-@Document
+@Document(collection = "musik")
 public class Musik {
 
     @Id
@@ -12,8 +12,13 @@ public class Musik {
     private String title;
     private String artist;
 
+    public Musik(){
 
-    public Musik() {
+    }
+
+
+    public Musik(String title) {
+    this.title = title;
 
     }
 
@@ -22,6 +27,9 @@ public class Musik {
         this.artist = artist;
         this.title = title;
     }
+
+
+
     public String getId() {
         return id;
     }
