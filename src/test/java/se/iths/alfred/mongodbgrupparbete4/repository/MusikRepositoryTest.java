@@ -36,8 +36,7 @@ import static org.junit.jupiter.api.Assertions.*;
         @Test
         void SaveAndVerifyMessageSaved() {
 
-            // String genre = "Dandsband";
-            // String artist = "LasseStefanz";
+
             String title = "Peppelinos bar";
 
             Musik musik = new Musik(title);
