@@ -30,7 +30,7 @@ bsonType: 'string'
 | Collection: tv-spel | Java-klass: Game  |
 |---------------------|-------------------|
 | id                  | String (not null) |
-| title               | String            |
+| title               | String (not null) |
 | platform            | String            |
 
 ### Pierre
@@ -38,18 +38,22 @@ bsonType: 'string'
 | Collection: musik | Java-klass: Musik |
 |-------------------|-------------------|
 | id                | String (not null) |
-| title             | String            |
+| title             | String (not null) |
 | genre             | String            |
+| artist            | String            |
 
 ### Antonia
 
 | Collection: filmer | Java-klass: Movie |
 |--------------------|-------------------|
 | id                 | String (not null) |
-| title              | String            |
+| title              | String (not null) |
 | genre              | String            |
 
 ## Miljövariabler
 
 Applikation: MONGODB_URI  
 Tester: MONGODB_URI_TEST
+
+Med miljövariabeln MONGODB_URI kopplas vi till huvuddatabasen med en användare som har read/write-behörigheter.
+MONGODB_URI_TEST-variabeln använder en annan testdatabas och testerna kopplas till en testanvändare.
