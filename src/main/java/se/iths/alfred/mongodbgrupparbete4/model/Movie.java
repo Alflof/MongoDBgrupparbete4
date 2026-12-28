@@ -33,9 +33,6 @@ public class Movie {
 
     @Override
     public String toString() {
-        return "Film: " + title + " " +
-                "Genre:" + genre + " " +
-                "Id: " + id;
-
+        return "Movie | ID: " + id + " | Title: " + title + " | Genre: " + genre;
     }
 }

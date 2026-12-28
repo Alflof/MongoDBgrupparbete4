@@ -12,13 +12,13 @@ public class Musik {
     private String title;
     private String artist;
 
-    public Musik(){
+    public Musik() {
 
     }
 
 
     public Musik(String title) {
-    this.title = title;
+        this.title = title;
 
     }
 
@@ -27,7 +27,6 @@ public class Musik {
         this.artist = artist;
         this.title = title;
     }
-
 
 
     public String getId() {
@@ -48,11 +47,6 @@ public class Musik {
 
     @Override
     public String toString() {
-        return "Musik{" +
-                "id='" + id + '\'' +
-                ", genre='" + genre + '\'' +
-                ", artist='" + artist + '\'' +
-                ", title='" + title + '\'' +
-                '}';
+        return "Musik | ID: " + id + " | Title: " + title + " | Artist: " + artist + " | Genre: " + genre;
     }
 }
